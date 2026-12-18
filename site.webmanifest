@@ -1,10 +1,10 @@
 {
-  "name": "petsignal",
-  "short_name": "petsignal",
+  "name": "Tatzenfunk",
+  "short_name": "Tatzenfunk",
   "lang": "de",
   "start_url": ".",
   "display": "standalone",
-  "background_color": "#16227A",
+  "background_color": "#C8E5F9",
   "theme_color": "#16227A",
   "icons": [
     { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
