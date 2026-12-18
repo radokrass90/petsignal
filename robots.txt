@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://radokrass90.github.io/petsignal/sitemap.xml
+Sitemap: https://tatzenfunk.de/sitemap.xml
